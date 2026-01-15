@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../css/gallery.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+	<title>gallery</title>
+
+	</head>
+<body>
+    <header>
+        <div><h2>Al Raha hotel</h2>
+    <p style="font-size: small;">book your room with the bist price</p> </div>
+<div class="start"><i class="fa-solid fa-bars"></i></div>
+
+<nav> <a href="booking.html" target="_blank">book now</a>
+		<a href="contact.html" target="_blank">contact</a>
+	<a href="services.html" target="_blank">service</a>
+	<a href="../index.html" target="_blank">about</a> </nav>
+
+</header>
+        <section> <h3>Take a look at our hotel's rooms and an overview of the prices</h3></section>
+        <main>
+            
+            <div class="bb">
+</div>
+</main>
+</body>
+</html>
